@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front End Assignments </title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Front End Assignments</h1>
+        
+        <!-- Assignment 1: Semantic and Non-Semantic Tags -->
+        <div class="assignment">
+            <h2>1. Semantic & Non-Semantic Tags with Web Page Layout</h2>
+            
+            <!-- Semantic Tags -->
+            <header class="header">
+                <h1>Welcome to my website!</h1>
+                <p>This is the home page of my website.</p>
+            </header>
+            
+            <nav class="nav">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+            
+            <section class="section">
+                <article class="article">
+                    <h2>About Me</h2>
+                    <p>My name is John Doe and I'm a web developer.</p>
+                    <ol>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ol>
+                </article>
+            </section>
+            
+            <!-- Non-Semantic Tags with Table Layout -->
+            <div class="non-semantic-container">
+                <div class="flex-table">
+                    <div class="flex-row">
+                        <div class="flex-cell">Row 1, Column 1</div>
+                        <div class="flex-cell">Row 1, Column 2</div>
+                    </div>
+                    <div class="flex-row">
+                        <div class="flex-cell">Row 2, Column 1</div>
+                        <div class="flex-cell">Row 2, Column 2</div>
+                    </div>
+                </div>
+            </div>
+            
+            <section class="section">
+                <h2>Contact Me</h2>
+                <form>
+                    <div class="form-group">
+                        <label>Name:</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label>Message:</label>
+                        <textarea rows="3" placeholder="Enter your message"></textarea>
+                    </div>
+                    <button type="submit" style="padding: 10px 20px; background-color: #4CAF50; color: white; border: none;">Send</button>
+                </form>
+            </section>
+            
+            <footer style="background-color: #333; color: white; padding: 20px; margin-top: 20px;">
+                <p>Write some content here</p>
+                <p>write Some more content here</p>
+            </footer>
+        </div>
+        
+        <!-- Assignment 2: Menu Card using Table and Inline CSS -->
+        <div class="assignment">
+            <h2>2. Menu Card using Table and Inline CSS</h2>
+            
+            <table class="menu-table">
+                <tr>
+                    <th colspan="2" style="background-color: #4CAF50; color: white;">MENU CARD</th>
+                    <th colspan="2" style="background-color: #f44336; color: white;">NON-VEG</th>
+                </tr>
+                <tr>
+                    <td colspan="2" style="background-color: #4CAF50; color: white; font-weight: bold;">PURE VEG</td>
+                    <td colspan="2" style="background-color: #FFA500; color: white; font-weight: bold;">BREAK'S</td>
+                </tr>
+                <tr style="background-color: #ddd; font-weight: bold;">
+                    <td>Menu</td>
+                    <td>Price</td>
+                    <td>Menu</td>
+                    <td>Price</td>
+                </tr>
+                <tr>
+                    <td>Mutter Paneer</td>
+                    <td>200</td>
+                    <td>Tandoori Roti</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Shahi Paneer</td>
+                    <td>220</td>
+                    <td>Lachha Paratha</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Kaju Masala</td>
+                    <td>220</td>
+                    <td>Butter Naan</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>Palak Paneer</td>
+                    <td>180</td>
+                    <td>Roomali Roti</td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td>Veg Kolhapuri</td>
+                    <td>160</td>
+                    <td>Aloo Paratha</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Dal Tadka</td>
+                    <td>150</td>
+                    <td>Plain Naan</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Bhindi Fry</td>
+                    <td>170</td>
+                    <td>Garlic Naan</td>
+                    <td>30</td>
+                </tr>
+            </table>
+            
+            <table class="menu-table">
+                <tr style="background-color: #FFA500; color: white; font-weight: bold;">
+                    <td>RICE</td>
+                    <td></td>
+                    <td>CHINESE</td>
+                    <td></td>
+                    <td>SOUTH-INDIAN</td>
+                </tr>
+                <tr style="background-color: #ddd; font-weight: bold;">
+                    <td>Menu</td>
+                    <td>Price</td>
+                    <td>Menu</td>
+                    <td>Price</td>
+                    <td>Menu</td>
+                    <td>Price</td>
+                </tr>
+                <tr>
+                    <td>Jeera Rice</td>
+                    <td>130</td>
+                    <td>Noodles</td>
+                    <td>140/70</td>
+                    <td>Plain Dosa</td>
+                    <td>35</td>
+                </tr>
+                <tr>
+                    <td>Veg Pulao</td>
+                    <td>130</td>
+                    <td>Manchurian</td>
+                    <td>130/65</td>
+                    <td>Masala Dosa</td>
+                    <td>45</td>
+                </tr>
+                <tr>
+                    <td>Plain Rice</td>
+                    <td>90</td>
+                    <td>Fried Rice</td>
+                    <td>100/50</td>
+                    <td>Vada Sambar</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>Biryani</td>
+                    <td>150</td>
+                    <td>Manchow Soup</td>
+                    <td>90</td>
+                    <td>Idli Sambar</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Tawa Pulao</td>
+                    <td>100</td>
+                    <td>Schezwan Cholis</td>
+                    <td>160/80</td>
+                    <td>Pulihora</td>
+                    <td>110</td>
+                </tr>
+                <tr>
+                    <td>Paneer Pulao</td>
+                    <td>140</td>
+                    <td>Savoury Noodles</td>
+                    <td>160/80</td>
+                    <td>Upma</td>
+                    <td>70</td>
+                </tr>
+                <tr>
+                    <td>Mutton Pulao</td>
+                    <td>140</td>
+                    <td>Schezwan Fried Rice</td>
+                    <td>160/80</td>
+                    <td>Onion Spanj Dosa</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>Chicken Pulao</td>
+                    <td>210</td>
+                    <td>Chicken Manchow Soup</td>
+                    <td>170/90</td>
+                    <td>Rasam Rice</td>
+                    <td>50</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Assignment 3: Form Input Controls -->
+        <div class="assignment">
+            <h2>3. Form Input Controls Example</h2>
+            
+            <div class="form-container">
+                <form>
+                    <div class="form-group">
+                        <label>Name:</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Password:</label>
+                        <input type="password" placeholder="Enter your password">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Age:</label>
+                        <input type="number" min="1" max="100" value="18">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Rating:</label>
+                        <input type="range" min="1" max="10" value="5">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Date of Birth:</label>
+                        <input type="date" value="2000-01-01">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Time:</label>
+                        <input type="time" value="12:00">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Week:</label>
+                        <input type="week">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Month:</label>
+                        <input type="month">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Datetime-Local:</label>
+                        <input type="datetime-local">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>URL:</label>
+                        <input type="url" placeholder="Enter URL">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Search:</label>
+                        <input type="search" placeholder="Search...">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Gender:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="male"> Male</label>
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Interests:</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="interest" value="reading"> Reading</label>
+                            <label><input type="checkbox" name="interest" value="sports"> Sports</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Country:</label>
+                        <select>
+                            <option>United States</option>
+                            <option>Canada</option>
+                            <option>UK</option>
+                            <option>India</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Message:</label>
+                        <textarea rows="3" placeholder="Enter your message"></textarea>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Assignment 4: Flipkart Login Page -->
+        <div class="assignment">
+            <h2>4. Flipkart Login Page</h2>
+            
+            <div class="flipkart-login">
+                <h3>Login</h3>
+                <p style="color: #666; margin-bottom: 20px;">Get access to your Orders, Wishlist and Recommendations</p>
+                
+                <input type="text" placeholder="Enter Email/Mobile number">
+                
+                <p class="terms">By continuing, you agree to Flipkart's Terms of Use and Privacy Policy</p>
+                
+                <button>Request OTP</button>
+                
+                <p class="create-account">New to Flipkart? Create an account.</p>
+            </div>
+        </div>
+        
+        <!-- Assignment 5: Flexbox Properties -->
+        <div class="assignment">
+            <h2>5. Flexbox Properties Demonstration</h2>
+            
+            <div class="flex-properties">
+                <div class="property-card">
+                    <h3>display: flex</h3>
+                    <div style="display: flex; background-color: #f1f1f1;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 2</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 3</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h3>flex-direction: column</h3>
+                    <div style="display: flex; flex-direction: column; background-color: #f1f1f1;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 2</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px;">Item 3</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h3>justify-content: space-between</h3>
+                    <div style="display: flex; justify-content: space-between; background-color: #f1f1f1;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px;">Item 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px;">Item 2</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px;">Item 3</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h3>align-items: center</h3>
+                    <div style="display: flex; align-items: center; height: 100px; background-color: #f1f1f1;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px;">Item 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 20px;">Item 2</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 5px;">Item 3</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h3>flex-wrap: wrap</h3>
+                    <div style="display: flex; flex-wrap: wrap; background-color: #f1f1f1; width: 200px;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px; width: 80px;">Item 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px; width: 80px;">Item 2</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; margin: 5px; width: 80px;">Item 3</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h3>flex-grow</h3>
+                    <div style="display: flex; background-color: #f1f1f1;">
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; flex-grow: 1;">Grow 1</div>
+                        <div style="background-color: #4CAF50; color: white; padding: 10px; flex-grow: 2;">Grow 2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Assignment 6: Grid Layout -->
+        <div class="assignment">
+            <h2>6. Standard Web Layout using GRID</h2>
+            
+            <div class="grid-container">
+                <div class="grid-item header-area">Header</div>
+                <div class="grid-item sidebar-area">Sidebar<br>This is the right sidebar content.</div>
+                <div class="grid-item main-area">Main Content<br>The core website content about the subject here.</div>
+                <div class="grid-item footer-area">Footer</div>
+            </div>
+        </div>
+        
+        <!-- Assignment 7: JavaScript Loops, Operators and Conditions -->
+        <div class="assignment">
+            <h2>7. JavaScript Loops, Operators and Conditions</h2>
+            
+            <div id="js-output" style="background-color: #f9f9f9; padding: 20px; border-radius: 5px;">
+                <h3>Output:</h3>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <tr style="background-color: #4CAF50; color: white;">
+                        <th style="padding: 10px; border: 1px solid #ddd;">Statement</th>
+                        <th style="padding: 10px; border: 1px solid #ddd;">Description</th>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;"><code>var i = 0;</code></td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Initializes the loop counter.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;"><code>while (i < 5) {</code></td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Loop condition: i < 5</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;"><code>document.write(i);</code></td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Prints the value of i.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;"><code>i++;</code></td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Increments the loop counter.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;"><code>}</code></td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">End of the loop body.</td>
+                    </tr>
+                </table>
+                
+                <div style="margin-top: 20px; padding: 15px; background-color: white; border-radius: 5px;">
+                    <h4>Loop Output:</h4>
+                    <div id="loop-demo" style="font-size: 20px; color: #4CAF50;">
+                        <script>
+                            document.write("Loop output: ");
+                            for(var i = 0; i < 5; i++) {
+                                document.write(i + " ");
+                            }
+                        </script>
+                    </div>
+                    
+                    <h4>Condition Example:</h4>
+                    <div id="condition-demo">
+                        <script>
+                            var age = 18;
+                            if(age >= 18) {
+                                document.write("Age " + age + " is eligible for voting.");
+                            } else {
+                                document.write("Age " + age + " is not eligible for voting.");
+                            }
+                        </script>
+                    </div>
+                    
+                    <h4>Operator Examples:</h4>
+                    <div>
+                        <script>
+                            var a = 10, b = 5;
+                            document.write("Arithmetic: " + a + " + " + b + " = " + (a + b) + "<br>");
+                            document.write("Comparison: " + a + " > " + b + " = " + (a > b) + "<br>");
+                            document.write("Logical (AND): true && false = " + (true && false) + "<br>");
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Assignment 8: Bulb Design using DOM -->
+        <div class="assignment">
+            <h2>8. Bulb Design using DOM Model</h2>
+            
+            <div class="bulb-container">
+                <div id="bulb" class="bulb bulb-off"></div>
+                
+                <div class="bulb-controls">
+                    <button class="on-btn" onclick="turnOn()">ON</button>
+                    <button class="off-btn" onclick="turnOff()">OFF</button>
+                </div>
+                
+                <script>
+                    function turnOn() {
+                        var color = prompt("Enter color for the bulb:");
+                        var bulb = document.getElementById('bulb');
+                        bulb.style.backgroundColor = color;
+                        bulb.style.boxShadow = "0 0 50px " + color;
+                        bulb.classList.remove('bulb-off');
+                    }
+                    
+                    function turnOff() {
+                        var bulb = document.getElementById('bulb');
+                        bulb.style.backgroundColor = "#f5f5f5";
+                        bulb.style.boxShadow = "none";
+                        bulb.classList.add('bulb-off');
+                    }
+                </script>
+            </div>
+            
+            <!-- Login Modal from the last image -->
+            <div class="login-modal">
+                <h3 style="text-align: center;">127.0.0.1:5901 login</h3>
+                <p>username: <input type="text" style="width: 100%; margin: 5px 0;"></p>
+                <p>password: <input type="password" style="width: 100%; margin: 5px 0;"></p>
+                <div style="display: flex; justify-content: space-between;">
+                    <button style="padding: 5px 15px;">Login</button>
+                    <button style="padding: 5px 15px;">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Additional JavaScript for demonstration
+        console.log("All assignments loaded successfully!");
+        
+        // Example of operators and conditions
+        var x = 10, y = 20;
+        console.log("Operator Demo:");
+        console.log("x + y =", x + y);
+        console.log("x > y?", x > y);
+        console.log("x < y && y > 15?", x < y && y > 15);
+    </script>
+</body>
+</html>
